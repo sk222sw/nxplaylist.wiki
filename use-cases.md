@@ -17,3 +17,11 @@
 1. Playlist title is too long/too short/has invalid characters
 2. System presents an error message.
 3. Step 2 in main scenario. 
+
+## uc2 - Show playlist
+
+### pre-requirements
+1. Playlist exists, uc1.
+
+### Main scenario
+
