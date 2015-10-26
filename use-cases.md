@@ -26,7 +26,7 @@
 
 ### Main scenario
 1. User selects a playlist.
-2. System presents all tracks in the playlist, and playlist info (title, number of songs)
+2. System presents all tracks in the playlist, and playlist info (title, number of tracks)
 
 ## uc3 - Delete playlist
 
@@ -46,7 +46,7 @@
 1. User wants to add a track to a playlist.
 2. System asks for URL and title.
 3. User proves URL and title.
-4. System adds song to playlist.
+4. System adds track to playlist.
 5. System presents success message.
 
 ### Alternative scenario
