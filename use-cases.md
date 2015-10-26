@@ -14,6 +14,7 @@
 ### Alternative scenario
 
 1a. Playlist title is wrong
+
 1. Playlist title is too long/too short/has invalid characters
 2. System presents an error message.
 3. Step 2 in main scenario. 
@@ -47,3 +48,11 @@
 3. User proves URL and title.
 4. System adds song to playlist.
 5. System presents success message.
+
+### Alternative scenario
+
+1a. Track URL or title is wrong.
+
+1. Track title is too long/too short/has invalid characters
+2. System presents an error message.
+3. Step 2 in main scenario. 
