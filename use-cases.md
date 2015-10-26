@@ -1,0 +1,19 @@
+# Use cases
+
+## uc1 Create playlist
+
+### Main scenario
+
+1. User wants to create a new playlist.
+2. System asks for playlist title.
+3. User provides playlist title.
+4. User submits.
+5. System creates playlist.
+5. System presents success message.
+
+### Alternative scenario
+
+1a. Playlist title is wrong
+1. Playlist title is too long/too short/has invalid characters
+2. System presents an error message.
+3. Step 2 in main scenario. 
