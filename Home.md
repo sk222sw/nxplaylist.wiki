@@ -1,5 +1,5 @@
 #nxplaylist
 
-###use cases
+[vision](https://github.com/sk222sw/nxplaylist/wiki/vision)
 
-[https://github.com/sk222sw/nxplaylist/wiki/use-cases](#)
+[use cases](https://github.com/sk222sw/nxplaylist/wiki/use-cases)
