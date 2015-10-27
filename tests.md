@@ -164,6 +164,8 @@ pass
 
 Tests uc4
 
+Note: URL validation has not yet been implemented and is therefore not tested yet, although it's part of uc4.
+
 ## t1.1 - Correct title
 
 ### scenario
