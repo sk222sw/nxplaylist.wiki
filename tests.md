@@ -109,3 +109,163 @@ pass
 
 ***
 ***
+
+## Test case 3 - Delete playlist
+
+Tests uc3
+
+## t3.1 - Delete playlist
+
+### scenario
+
+user presses _Delete playlist_ in the "Techno" playlist and the correct playlist is deleted
+
+### data
+
+-
+
+### expected result
+
+playlist is deleted
+
+### pass/fail
+
+pass
+
+***
+***
+
+## Test case 4 - Create playlist
+
+Tests uc1
+
+## t1.1 - Correct title
+
+### scenario
+
+user inputs correct title
+
+### data
+
+"Techno"
+
+### expected result
+
+playlist is created
+
+### pass/fail
+
+pass
+
+***
+***
+
+## Test case 4 - Create track
+
+Tests uc4
+
+## t1.1 - Correct title
+
+### scenario
+
+user inputs correct title
+
+### data
+
+title: "Fôret De Vin - Lifeline"
+url: "https://www.youtube.com/watch?v=hsuK8Th8Ymk"
+
+### expected result
+
+track is added to playlist
+
+### pass/fail
+
+pass
+
+***
+
+## t4.2 - Short title
+
+### scenario
+
+user inputs a title that is too short
+
+### data
+
+title: "mu"
+url: "https://www.youtube.com/watch?v=hsuK8Th8Ymk"
+
+### expected result
+
+track is not created, error message displayed
+
+### pass/fail
+
+pass
+
+***
+
+## t4.3 - Long title
+
+### scenario
+
+user inputs a title that is too long
+
+### data
+
+title: "WOW THIS SONG IS SO GOOD I CANNOT STOP LISTENING TO IT"
+url: "https://www.youtube.com/watch?v=hsuK8Th8Ymk"
+
+### expected result
+
+track is not created, error message displayed
+
+### pass/fail
+
+pass
+
+***
+
+## t4.4 - Invalid title
+
+### scenario
+
+user inputs a title that has invalid characters
+
+### data
+
+"++.,/( eh"
+
+### expected result
+
+track is not created, error message displayed
+
+### pass/fail
+
+pass
+
+## Test case 5 - Delete track
+
+Tests uc5
+
+## t5.1 - Delete playlist
+
+### scenario
+
+user presses _Delete track_ in the "80s" playlist and the correct track is deleted
+
+### data
+
+-
+
+### expected result
+
+track is deleted
+
+### pass/fail
+
+pass
+
+***
+***
