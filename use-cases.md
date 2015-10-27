@@ -26,7 +26,7 @@
 
 ### Main scenario
 1. User selects a playlist.
-2. System presents all tracks in the playlist, and playlist info (title, number of tracks)
+2. System presents all tracks in the playlist, and playlist title
 
 ## uc3 - Delete playlist
 
