@@ -4,7 +4,7 @@
 
 Tests uc1
 
-## t1 - Correct title
+## t1.1 - Correct title
 
 ### scenario
 
@@ -18,33 +18,69 @@ user inputs correct title
 
 playlist is created
 
-### result
+### pass/fail
 
 pass
-
 
 ***
 
-
-## Test case 1 - Create playlist
-
-Tests uc1
-
-## t1 - Correct title
+## t1.2 - Short title
 
 ### scenario
 
-user inputs correct title
+user inputs a title that is too short
 
 ### data
 
-"Techno"
+"90"
 
 ### expected result
 
-playlist is created
+playlist is not created, error message displayed
 
-### result
+### pass/fail
 
 pass
+
+***
+
+## t1.3 - Long title
+
+### scenario
+
+user inputs a title that is too long
+
+### data
+
+"012345678901234567890123456789012345678901234567890123456789"
+
+### expected result
+
+playlist is not created, error message displayed
+
+### pass/fail
+
+pass
+
+***
+
+## t1.3 - Invalid title
+
+### scenario
+
+user inputs a title that has invalid characters
+
+### data
+
+"++.,/( eh"
+
+### expected result
+
+playlist is not created, error message displayed
+
+### pass/fail
+
+pass
+
+***
 
