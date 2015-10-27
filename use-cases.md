@@ -57,7 +57,7 @@
 2. System presents an error message.
 3. Step 2 in main scenario. 
 
-## Delete track from playlist
+## uc5 - Delete track from playlist
 
 ### Pre-requirements
 1. Playlist is selected, uc2.
