@@ -84,3 +84,28 @@ pass
 
 ***
 ***
+
+## Test case 2 - Show playlist
+
+Tests uc2
+
+## t2.1 - Show playlist
+
+### scenario
+
+user clicks a playlist "80s" and the correct playlist is loaded
+
+### data
+
+-
+
+### expected result
+
+playlist "80s" is loaded
+
+### pass/fail
+
+pass
+
+***
+***
