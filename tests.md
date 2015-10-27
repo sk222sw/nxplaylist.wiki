@@ -135,31 +135,6 @@ pass
 ***
 ***
 
-## Test case 4 - Create playlist
-
-Tests uc1
-
-## t1.1 - Correct title
-
-### scenario
-
-user inputs correct title
-
-### data
-
-"Techno"
-
-### expected result
-
-playlist is created
-
-### pass/fail
-
-pass
-
-***
-***
-
 ## Test case 4 - Create track
 
 Tests uc4
